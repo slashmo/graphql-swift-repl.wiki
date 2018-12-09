@@ -1,0 +1,1 @@
+This Wiki is used to describe the technical details of the Lexer I've written for [the GraphQL Swift repository](https://github.com/ocelotgraphql/graphql-swift/tree/master/Sources/GraphQL/Language/Lexer).
