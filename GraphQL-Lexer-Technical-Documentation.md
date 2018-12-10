@@ -24,7 +24,7 @@ The internals use another struct called `Cont`, which holds a single property ca
 Besides holding a mutable instance of a `Cont` the `Lexer` holds a mutable instance of the remaining substring.
 
 #### startState & consumeToken
-The `startState` method is the initial value of the `cont` property. It returns a `Cont` and implements its `run` property by removing the first character from the remaining substring and by returning the result of a call to `consume(_:Character, startingAt:Int)`s returned `Cont`. From then on it's basically just calling other private methods that return `Cont`s based on the characters UTF-8 codepoint.
+The `startState` method is the initial value of the `cont` property. It returns a `Cont` and implements its `run` property by removing the first character from the remaining substring and by returning the result of a call to `consume(_:startingAt:)`s returned `Cont`. From then on it's basically just calling other private methods that return `Cont`s based on the characters UTF-8 codepoint.
 
 ### Public API
 
